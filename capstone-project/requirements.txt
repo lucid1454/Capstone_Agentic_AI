@@ -1,0 +1,12 @@
+streamlit>=1.36
+python-dotenv>=1.0
+requests>=2.31
+fastapi>=0.111
+uvicorn>=0.30
+langgraph>=0.2
+langchain-openai>=0.1
+llama-index>=0.10
+llama-index-embeddings-huggingface>=0.2
+sentence-transformers>=3.0
+crewai>=0.51
+google-adk[a2a]>=1.0

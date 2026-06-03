@@ -1,0 +1,12 @@
+C:\Users\Admin\Documents\capstone-project\adk-services\network_diagnostics\agent.py:99: UserWarning: [EXPERIMENTAL] to_a2a: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  a2a_app = to_a2a(root_agent, host="127.0.0.1", port=8001)
+C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\adk\a2a\utils\agent_to_a2a.py:173: UserWarning: [EXPERIMENTAL] A2aAgentExecutor: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  else A2aAgentExecutor(runner=runner or create_runner)
+C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\adk\a2a\executor\a2a_agent_executor.py:81: UserWarning: [EXPERIMENTAL] A2aAgentExecutorConfig: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  self._config = config or A2aAgentExecutorConfig()
+C:\Users\Admin\AppData\Local\Programs\Python\Python313\Lib\site-packages\google\adk\a2a\utils\agent_to_a2a.py:189: UserWarning: [EXPERIMENTAL] AgentCardBuilder: ADK Implementation for A2A support (A2aAgentExecutor, RemoteA2aAgent and corresponding supporting components etc.) is in experimental mode and is subject to breaking changes. A2A protocol and SDK are themselves not experimental. Once it's stable enough the experimental mode will be removed. Your feedback is welcome.
+  card_builder = AgentCardBuilder(
+INFO:     Started server process [12888]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8001 (Press CTRL+C to quit)
